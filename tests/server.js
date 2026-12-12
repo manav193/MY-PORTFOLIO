@@ -8,7 +8,9 @@ const __dirname = path.dirname(__filename);
 const PORT = process.env.PORT || 8085;
 const PUBLIC_DIR = process.env.PUBLIC_DIR
   ? path.resolve(__dirname, '..', process.env.PUBLIC_DIR)
-  : path.resolve(__dirname, '../frontend');
+  : fs.existsSync(path.resolve(__dirname, '../dist'))
+    ? path.resolve(__dirname, '../dist')
+    : path.resolve(__dirname, '../frontend');
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',

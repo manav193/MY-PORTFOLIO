@@ -238,8 +238,8 @@ if (caseStudy) {
 if (desktopArcadeAvailable) {
   initArcadeCinematicScene();
   initArcadeHardwareInputFixes();
-  initArcadeStandaloneBridge();
 }
+initArcadeStandaloneBridge();
 
 initRuntimeFixes();
 initReveal();

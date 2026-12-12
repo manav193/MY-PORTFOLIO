@@ -105,7 +105,9 @@ async function buildJS() {
     bundle: true,
     minify: true,
     sourcemap: false,
-    outfile: path.join(DIST_DIR, 'js/main.js'),
+    outdir: path.join(DIST_DIR, 'js'),
+    splitting: true,
+    format: 'esm',
     target: ['es2020'],
     define: {
       'process.env.DEPLOY_BASE': JSON.stringify(DEPLOY_BASE)

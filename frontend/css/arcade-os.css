@@ -3537,3 +3537,7 @@ input[type="range"].is-ui-focused::-webkit-slider-thumb {
   color: #38bdf8 !important;
   box-shadow: 0 4px 12px rgba(0,0,0,0.4) !important;
 }
+
+.placeholder-back-btn, .snake-menu-btn, .avatar-option, .filter-btn, .builder-tab-btn, .theme-swatch-btn { transition: all 0.15s ease; }
+
+.breakout-menu-btn, .sys-back-btn, .sys-btn, .achievement-card, .modal-btn, .category-tab { transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1); }
