@@ -1,5 +1,5 @@
 const PROJECT_TRUST = {
-  'arcade-os': { maturity: 'Interactive Prototype', repo: 'https://github.com/manav193/MY-PORTFOLIO' },
+  'arcade-os': { maturity: 'Live Product', repo: 'https://github.com/manav193/ARCADE-OS' },
   nimo: { maturity: 'Live Product', repo: 'https://github.com/manav193/NIMO-CORE' },
   toolverse: { maturity: 'Live Product', repo: 'https://github.com/manav193/ToolVerse' },
   'shift-zero': { maturity: 'Interactive Prototype', repo: 'https://github.com/manav193/SHIFT-ZERO' },
@@ -12,8 +12,10 @@ const PROJECT_TRUST = {
 
 const SERVICES = [
   { id: 'portfolio', name: 'Portfolio', url: () => `${location.origin}/`, kind: 'site' },
-  { id: 'toolverse', name: 'ToolVerse', url: () => 'https://tool-verse-theta.vercel.app/', kind: 'site' },
+  { id: 'toolverse', name: 'ToolVerse', url: () => 'https://toolverse.codes/', kind: 'site' },
   { id: 'veldora', name: 'VELDORA', url: () => 'https://veldora-bites.vercel.app/', kind: 'site' },
+  { id: 'arcade', name: 'ArcadeOS', url: () => 'https://arcade-os-one.vercel.app/', kind: 'site' },
+  { id: 'priyas-kitchen', name: "Priya's Kitchen", url: () => 'https://priya-s-kitchen-blond.vercel.app/', kind: 'site' },
   { id: 'nimo', name: 'NIMO Worker', url: () => 'https://nimo-core.manav-nimo.workers.dev/api/health', kind: 'worker' }
 ];
 
@@ -71,7 +73,7 @@ async function probe(service) {
       mode: service.kind === 'worker' ? 'no-cors' : 'cors',
       headers: { Accept: service.kind === 'worker' ? 'application/json' : 'text/html,application/xhtml+xml' }
     });
-    return { ok: response.ok || response.type === 'opaque', status: response.status, latency: Math.round(performance.now() - started) };
+    return { ok: response.ok, reachable: response.type === 'opaque', status: response.status, latency: Math.round(performance.now() - started) };
   } catch (error) {
     return { ok: false, status: 0, latency: Math.round(performance.now() - started), reason: error?.name === 'AbortError' ? 'Timed out' : 'Unreachable' };
   } finally { clearTimeout(timer); }
@@ -101,9 +103,9 @@ function mountHealthDashboard() {
       card.querySelector('[data-health-state]').textContent = 'Checking latest endpoint…';
       const result = await probe(service);
       card.classList.remove('is-checking');
-      card.classList.toggle('is-online', result.ok);
+      card.classList.toggle('is-online', result.ok || result.reachable);
       card.classList.toggle('is-offline', !result.ok);
-      card.querySelector('[data-health-state]').textContent = result.ok ? 'Operational' : (result.reason || `HTTP ${result.status}`);
+      card.querySelector('[data-health-state]').textContent = result.ok ? 'Operational' : (result.reachable ? 'Reachable (status hidden by CORS)' : (result.reason || `HTTP ${result.status}`));
       card.querySelector('[data-health-meta]').textContent = `${result.latency} ms · ${result.status ? `HTTP ${result.status}` : 'No response'}`;
     }));
     refreshButton.disabled = false;

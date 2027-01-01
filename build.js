@@ -189,6 +189,7 @@ function processHTMLContent(content, base, siteUrl, fileName) {
     'portfolio.availability': portfolioConfig.availability,
     'PORTFOLIO.AVAILABILITY': portfolioConfig.availability,
     'portfolio.githubUrl': portfolioConfig.githubUrl,
+    'portfolio.linkedinUrl': portfolioConfig.linkedinUrl || '',
     'PORTFOLIO.GITHUBURL': portfolioConfig.githubUrl,
     'portfolio.email': portfolioConfig.email,
     'PORTFOLIO.EMAIL': portfolioConfig.email,

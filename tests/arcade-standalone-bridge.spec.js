@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 const repository = 'https://github.com/manav193/ARCADE-OS';
+const liveUrl = 'https://arcade-os-one.vercel.app/';
 
 test.describe('Standalone ArcadeOS portfolio bridge', () => {
   test.beforeEach(async ({ page }) => {
@@ -12,14 +13,18 @@ test.describe('Standalone ArcadeOS portfolio bridge', () => {
   test('exposes a verified public repository contract', async ({ page }) => {
     const contract = await page.evaluate(() => ({
       repository: window.ArcadeStandalone.repository,
+      liveUrl: window.ArcadeStandalone.liveUrl,
       openRepository: typeof window.ArcadeStandalone.openRepository,
+      openLive: typeof window.ArcadeStandalone.openLive,
       refresh: typeof window.ArcadeStandalone.refresh,
       state: document.documentElement.dataset.arcadeStandaloneBridge
     }));
 
     expect(contract).toEqual({
       repository,
+      liveUrl,
       openRepository: 'function',
+      openLive: 'function',
       refresh: 'function',
       state: 'ready'
     });
@@ -31,7 +36,7 @@ test.describe('Standalone ArcadeOS portfolio bridge', () => {
     await expect(card.locator('h3')).toContainText('Standalone Browser System');
 
     const source = card.locator('[data-launch-standalone-arcade]').first();
-    await expect(source).toHaveAttribute('href', repository);
+    await expect(source).toHaveAttribute('href', liveUrl);
     await expect(source).toHaveAttribute('target', '_blank');
     await expect(source).toHaveAttribute('rel', /noopener/);
     await expect(card.locator('[data-enter-arcade]')).toContainText('View Cabinet Experience');

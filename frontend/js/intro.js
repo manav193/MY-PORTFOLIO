@@ -264,7 +264,7 @@
     button.addEventListener('click', () => {
       if (button.dataset.introAction === 'enter') {
         if (typeof window.enterArcade === 'function') window.enterArcade();
-        else window.scrollTo({ top: window.innerHeight * 0.96, behavior: 'smooth' });
+        else document.getElementById('intro-sequence')?.scrollIntoView({ behavior: 'smooth' });
       } else if (button.dataset.introAction === 'work') {
         if (typeof window.exitArcadeToPortfolio === 'function') window.exitArcadeToPortfolio('work');
         else document.getElementById('work')?.scrollIntoView({ behavior: 'smooth' });
@@ -306,7 +306,8 @@
     }
 
     const maxScroll = Math.max(window.innerHeight, 1);
-    const rawProgress = window.scrollY / maxScroll;
+    const introTop = window.scrollY + introRect.top;
+    const rawProgress = (window.scrollY - introTop) / maxScroll;
     const targetProgress = Number.isFinite(rawProgress)
       ? Math.min(1, Math.max(0, rawProgress))
       : 0;

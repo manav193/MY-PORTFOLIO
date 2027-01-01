@@ -4,7 +4,7 @@
  */
 
 let currentState = 'PORTFOLIO';
-const ARCADE_UNDER_CONSTRUCTION = true;
+const ARCADE_UNDER_CONSTRUCTION = false;
 
 function ensureMaintenanceStyles() {
   if (document.getElementById('arcade-maintenance-styles')) return;
