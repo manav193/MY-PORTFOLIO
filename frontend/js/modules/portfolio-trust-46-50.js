@@ -65,18 +65,36 @@ function applyProjectTrust() {
 
 async function probe(service) {
   const started = performance.now();
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 7000);
+  const latency = () => Math.round(performance.now() - started);
+  const attempt = async (mode) => {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 7000);
+    try {
+      return await fetch(service.url(), {
+        method: 'GET', cache: 'no-store', signal: controller.signal, mode,
+        headers: { Accept: service.kind === 'worker' ? 'application/json' : 'text/html,application/xhtml+xml' }
+      });
+    } finally { clearTimeout(timer); }
+  };
   try {
-    const response = await fetch(service.url(), {
-      method: 'GET', cache: 'no-store', signal: controller.signal,
-      mode: service.kind === 'worker' ? 'no-cors' : 'cors',
-      headers: { Accept: service.kind === 'worker' ? 'application/json' : 'text/html,application/xhtml+xml' }
-    });
-    return { ok: response.ok, reachable: response.type === 'opaque', status: response.status, latency: Math.round(performance.now() - started) };
+    // First try a normal CORS request so a real HTTP status can be shown.
+    const response = await attempt(service.kind === 'worker' ? 'no-cors' : 'cors');
+    return { ok: response.ok, reachable: response.type === 'opaque', status: response.status, latency: latency() };
   } catch (error) {
-    return { ok: false, status: 0, latency: Math.round(performance.now() - started), reason: error?.name === 'AbortError' ? 'Timed out' : 'Unreachable' };
-  } finally { clearTimeout(timer); }
+    if (error?.name === 'AbortError' || service.kind === 'worker') {
+      return { ok: false, reachable: false, status: 0, latency: latency(), reason: error?.name === 'AbortError' ? 'Timed out' : 'Unreachable' };
+    }
+    // A cross-origin site without CORS headers makes fetch() throw even when
+    // the site is up. Retry in no-cors mode: an opaque response proves the
+    // server answered (status stays hidden, so we never claim "Operational"),
+    // while a truly down site (DNS/connection failure) still throws here.
+    try {
+      const opaque = await attempt('no-cors');
+      return { ok: false, reachable: opaque.type === 'opaque', status: 0, latency: latency() };
+    } catch (retryError) {
+      return { ok: false, reachable: false, status: 0, latency: latency(), reason: retryError?.name === 'AbortError' ? 'Timed out' : 'Unreachable' };
+    }
+  }
 }
 
 function healthMarkup(service) {
@@ -104,9 +122,9 @@ function mountHealthDashboard() {
       const result = await probe(service);
       card.classList.remove('is-checking');
       card.classList.toggle('is-online', result.ok || result.reachable);
-      card.classList.toggle('is-offline', !result.ok);
+      card.classList.toggle('is-offline', !result.ok && !result.reachable);
       card.querySelector('[data-health-state]').textContent = result.ok ? 'Operational' : (result.reachable ? 'Reachable (status hidden by CORS)' : (result.reason || `HTTP ${result.status}`));
-      card.querySelector('[data-health-meta]').textContent = `${result.latency} ms · ${result.status ? `HTTP ${result.status}` : 'No response'}`;
+      card.querySelector('[data-health-meta]').textContent = `${result.latency} ms · ${result.status ? `HTTP ${result.status}` : (result.reachable ? 'Server responded, status hidden' : 'No response')}`;
     }));
     refreshButton.disabled = false;
     section.dataset.checkedAt = new Date().toISOString();
