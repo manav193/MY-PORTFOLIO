@@ -13,7 +13,7 @@ const ROUTES = {
 const LIVE_TARGETS = {
   'arcade-os': () => `${location.origin}/`,
   nimo: () => 'https://nimo-core.manav-nimo.workers.dev/api/health',
-  toolverse: () => 'https://tool-verse-theta.vercel.app/',
+  toolverse: () => 'https://toolverse.codes/',
   'velora-bites': () => 'https://veldora-bites.vercel.app/'
 };
 

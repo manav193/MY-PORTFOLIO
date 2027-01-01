@@ -1,5 +1,4 @@
 %PDF-1.4
-%ABCD
 1 0 obj
 << /Type /Catalog /Pages 2 0 R >>
 endobj
@@ -7,156 +6,66 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 6866 >>
+<< /Length 2926 >>
 stream
-0.1200 0.1600 0.2000 rg
-BT /F2 20.00 Tf 1 0 0 1 36.00 750.00 Tm (MANAV AGARWAL) Tj ET
-0.1200 0.3100 0.4700 rg
-BT /F2 10.00 Tf 1 0 0 1 36.00 730.00 Tm (CREATIVE FRONTEND DEVELOPER | UI/UX DESIGNER) Tj ET
-0.3200 0.3800 0.4300 rg
-BT /F1 7.40 Tf 1 0 0 1 36.00 714.00 Tm (Hyderabad, India | monographpixel@gmail.com | manavagarwal.me | github.com/manav193) Tj ET
-0.1200 0.3100 0.4700 rg
-BT /F2 9.50 Tf 1 0 0 1 36.00 694.00 Tm (PROFILE) Tj ET
-0.8500 0.8900 0.9300 RG
-0.60 w 36.00 688.00 m 576.00 688.00 l S
-0.1200 0.1600 0.2000 rg
-BT /F1 8.20 Tf 1 0 0 1 36.00 677.00 Tm (Creative frontend developer and UI/UX designer building interactive browser products, responsive interfaces,) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 8.20 Tf 1 0 0 1 36.00 666.50 Tm (game systems, and AI-assisted workflows. Strong in vanilla JavaScript, modern CSS, web APIs, performance-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 8.20 Tf 1 0 0 1 36.00 656.00 Tm (focused UI, and visual storytelling. Open to junior frontend roles and freelance projects.) Tj ET
-0.1200 0.3100 0.4700 rg
-BT /F2 9.50 Tf 1 0 0 1 36.00 642.50 Tm (TECHNICAL SKILLS) Tj ET
-0.8500 0.8900 0.9300 RG
-0.60 w 36.00 636.50 m 576.00 636.50 l S
-0.1200 0.3100 0.4700 rg
-BT /F2 7.80 Tf 1 0 0 1 36.00 625.50 Tm (Frontend) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.80 Tf 1 0 0 1 94.00 625.50 Tm (HTML5, CSS3, JavaScript \(ES Modules\), Responsive UI, Canvas, Web Audio, PWA, Accessibility) Tj ET
-0.1200 0.3100 0.4700 rg
-BT /F2 7.80 Tf 1 0 0 1 36.00 615.00 Tm (Tools) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.80 Tf 1 0 0 1 94.00 615.00 Tm (Git/GitHub, Playwright, Vercel, Figma, Godot 4 / GDScript) Tj ET
-0.1200 0.3100 0.4700 rg
-BT /F2 7.80 Tf 1 0 0 1 36.00 604.50 Tm (Design) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.80 Tf 1 0 0 1 94.00 604.50 Tm (UI/UX, Interaction Design, Design Systems, Prototyping, Graphic Design, Video Editing) Tj ET
-0.1200 0.3100 0.4700 rg
-BT /F2 9.50 Tf 1 0 0 1 36.00 591.00 Tm (SELECTED PROJECTS) Tj ET
-0.8500 0.8900 0.9300 RG
-0.60 w 36.00 585.00 m 576.00 585.00 l S
-0.1200 0.1600 0.2000 rg
-BT /F2 8.40 Tf 1 0 0 1 36.00 574.00 Tm (MY-PORTFOLIO / ArcadeOS - Live | GitHub) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 564.00 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 564.00 Tm (Built a modular browser-based portfolio/arcade OS with multiple playable games, creative/system tools,) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 554.90 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 554.90 Tm (persistent settings, diagnostics, offline support, and gamepad input.) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 545.80 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 545.80 Tm (Unified keyboard, touch, and gamepad input.) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 536.70 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 536.70 Tm (Includes NIMO, a local-first portfolio assistant with English/Hindi/Hinglish intent handling, contextual) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 527.60 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 527.60 Tm (navigation, and developer-focused knowledge.) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F2 8.40 Tf 1 0 0 1 36.00 517.50 Tm (ToolVerse - Live | GitHub) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 506.50 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 506.50 Tm (Built a privacy-first PWA with 70+ browser tools across PDF, image, text, developer, student, and) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 497.40 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 497.40 Tm (calculator workflows.) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 488.30 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 488.30 Tm (Implemented modular vanilla JS, static-site generation, offline caching, SEO/accessibility improvements,) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 479.20 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 479.20 Tm (and Playwright testing.) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F2 8.40 Tf 1 0 0 1 36.00 469.10 Tm (VELDORA-BITES - Live | GitHub) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 458.10 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 458.10 Tm (Built a responsive restaurant website with separate menu and order flows, cart interaction, INR pricing,) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 449.00 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 449.00 Tm (offer/coupon UX, and production deployment.) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F2 8.40 Tf 1 0 0 1 36.00 438.90 Tm (SHIFT-ZERO - GitHub) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 427.90 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 427.90 Tm (Designed a Godot 4 game foundation with modular architecture, data-driven configuration, service interfaces,) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 41.00 418.80 Tm (-) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.65 Tf 1 0 0 1 50.00 418.80 Tm (CI, and mobile-first gravity-shifting gameplay systems.) Tj ET
-0.1200 0.3100 0.4700 rg
-BT /F2 9.50 Tf 1 0 0 1 36.00 408.70 Tm (EXPERIENCE & IMPACT) Tj ET
-0.8500 0.8900 0.9300 RG
-0.60 w 36.00 402.70 m 576.00 402.70 l S
-0.1200 0.1600 0.2000 rg
-BT /F2 7.80 Tf 1 0 0 1 36.00 391.70 Tm (2024 - Present) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F2 7.80 Tf 1 0 0 1 114.00 391.70 Tm (Independent Product Builder / Frontend Engineer) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.60 Tf 1 0 0 1 114.00 382.20 Tm (Built and shipped browser products, interactive portfolio systems, responsive websites, and UI experiments) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.60 Tf 1 0 0 1 114.00 373.20 Tm (using modern frontend workflows and AI-assisted development.) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F2 7.80 Tf 1 0 0 1 36.00 361.20 Tm (2018 - 2024) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F2 7.80 Tf 1 0 0 1 114.00 361.20 Tm (Creative Design & Visual Storytelling) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.60 Tf 1 0 0 1 114.00 351.70 Tm (6+ years of video editing, 2+ years of graphic design, and 20+ freelance client projects. Grew a creator) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.60 Tf 1 0 0 1 114.00 342.70 Tm (audience to 65K+ followers and generated 50M+ cumulative views.) Tj ET
-0.1200 0.3100 0.4700 rg
-BT /F2 9.50 Tf 1 0 0 1 36.00 329.70 Tm (EDUCATION) Tj ET
-0.8500 0.8900 0.9300 RG
-0.60 w 36.00 323.70 m 576.00 323.70 l S
-0.1200 0.1600 0.2000 rg
-BT /F2 8.20 Tf 1 0 0 1 36.00 312.70 Tm (B.Tech - Mechanical Engineering) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 8.00 Tf 1 0 0 1 184.00 312.70 Tm (| Brilliant Group of Technical Institutions) Tj ET
-0.1200 0.1600 0.2000 rg
-BT /F1 7.70 Tf 1 0 0 1 36.00 302.70 Tm (GitHub Student Developer Pack recipient) Tj ET
+BT
+/F2 20 Tf 1 0 0 1 48 800 Tm (MANAV AGARWAL) Tj
+/F2 11 Tf 1 0 0 1 48 775 Tm (Full-Stack & Python Developer | 3D Animation & Blender) Tj
+/F1 10 Tf 1 0 0 1 48 759 Tm (Hyderabad, Telangana, India | manavagarwal.me | github.com/manav193) Tj
+/F1 10 Tf 1 0 0 1 48 744 Tm (linkedin.com/in/manavagarwal193) Tj
+/F1 6 Tf 1 0 0 1 48 729 Tm () Tj
+/F2 12 Tf 1 0 0 1 48 721 Tm (PROFILE) Tj
+/F1 10 Tf 1 0 0 1 48 704 Tm (BTech Mechanical Engineering student \(2nd year, 4th semester\) at a JNTUH-affiliated) Tj
+/F1 10 Tf 1 0 0 1 48 689 Tm (college in Hyderabad. I build full-stack web apps, Python AI tools, and 3D animation.) Tj
+/F1 10 Tf 1 0 0 1 48 674 Tm (First-year average above 70%. Open to internships, freelance projects, and collaborations.) Tj
+/F1 6 Tf 1 0 0 1 48 659 Tm () Tj
+/F2 12 Tf 1 0 0 1 48 651 Tm (SKILLS) Tj
+/F1 10 Tf 1 0 0 1 48 634 Tm (Full-Stack: Next.js, JavaScript/TypeScript, HTML5 Canvas, Supabase \(RLS\), MongoDB Atlas,) Tj
+/F1 10 Tf 1 0 0 1 48 619 Tm (  Vercel, Razorpay checkout/webhooks, SEO, Google Analytics/Search Console) Tj
+/F1 10 Tf 1 0 0 1 48 604 Tm (Python & AI: Python, AI APIs, OpenCV, FFmpeg, MoviePy, automation, desktop apps) Tj
+/F1 10 Tf 1 0 0 1 48 589 Tm (3D & Design: Blender 3D animation/rendering, Adobe Illustrator, Photoshop, InDesign,) Tj
+/F1 10 Tf 1 0 0 1 48 574 Tm (  pen tool, motion graphics, kinetic-typography lyric reels) Tj
+/F1 10 Tf 1 0 0 1 48 559 Tm (Mechanical: AutoCAD, CAD/CAM basics, engineering mechanics, basic electrical wiring,) Tj
+/F1 10 Tf 1 0 0 1 48 544 Tm (  basic soldering) Tj
+/F1 6 Tf 1 0 0 1 48 529 Tm () Tj
+/F2 12 Tf 1 0 0 1 48 521 Tm (PROJECTS) Tj
+/F1 10 Tf 1 0 0 1 48 504 Tm (Jaadu - Python desktop AI assistant with a HUD-style interface for everyday automation.) Tj
+/F1 10 Tf 1 0 0 1 48 489 Tm (Priya's Kitchen - Full-stack restaurant ordering app: Next.js, Supabase with row-level) Tj
+/F1 10 Tf 1 0 0 1 48 474 Tm (  security, Razorpay payments.) Tj
+/F1 10 Tf 1 0 0 1 48 459 Tm (ARCADE-OS - Standalone browser operating system with seven playable games, switchable) Tj
+/F1 10 Tf 1 0 0 1 48 444 Tm (  skins, and persistent workspace sessions. Live: arcade-os-one.vercel.app) Tj
+/F1 10 Tf 1 0 0 1 48 429 Tm (Toolverse - Privacy-first suite of 70 browser utilities. Live: toolverse.codes) Tj
+/F1 10 Tf 1 0 0 1 48 414 Tm (ClassWiz Scientific Calculator, MY-PORTFOLIO \(manavagarwal.me\), NIMO tools.) Tj
+/F1 6 Tf 1 0 0 1 48 399 Tm () Tj
+/F2 12 Tf 1 0 0 1 48 391 Tm (EDUCATION) Tj
+/F1 10 Tf 1 0 0 1 48 374 Tm (BTech, Mechanical Engineering - Brilliant Group of Technical Institutions \(JNTUH-) Tj
+/F1 10 Tf 1 0 0 1 48 359 Tm (  affiliated\), Hyderabad. Currently in 2nd year / 4th semester.) Tj
+/F1 10 Tf 1 0 0 1 48 344 Tm (Google Data Analytics Professional Certificate \(Coursera\) - in progress.) Tj
+/F1 10 Tf 1 0 0 1 48 329 Tm (YuvaIntern online CAD/CAM internship pursued in 2026.) Tj
+/F1 10 Tf 1 0 0 1 48 314 Tm (GitHub Student Developer Pack member.) Tj
+ET
 endstream
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 6 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 xref
 0 7
 0000000000 65535 f 
-0000000015 00000 n 
-0000000064 00000 n 
-0000000121 00000 n 
-0000000257 00000 n 
-0000007174 00000 n 
-0000007271 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003229 00000 n 
+0000003299 00000 n 
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-7373
+3374
 %%EOF

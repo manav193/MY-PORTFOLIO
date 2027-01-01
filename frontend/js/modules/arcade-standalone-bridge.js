@@ -1,4 +1,5 @@
 const REPOSITORY_URL = 'https://github.com/manav193/ARCADE-OS';
+const LIVE_URL = 'https://arcade-os-one.vercel.app/';
 
 export function initArcadeStandaloneBridge() {
   if (document.documentElement.dataset.arcadeStandaloneBridge === 'ready') return;
@@ -18,7 +19,7 @@ export function initArcadeStandaloneBridge() {
     const launcher = event.target.closest('[data-launch-standalone-arcade]');
     if (!launcher) return;
     event.preventDefault();
-    openRepository();
+    openLive();
   });
 
   window.addEventListener('pagehide', () => {
@@ -28,7 +29,9 @@ export function initArcadeStandaloneBridge() {
 
   window.ArcadeStandalone = {
     repository: REPOSITORY_URL,
+    liveUrl: LIVE_URL,
     openRepository,
+    openLive,
     refresh: refreshBridge
   };
 }
@@ -50,6 +53,17 @@ function openRepository() {
   link.remove();
 }
 
+function openLive() {
+  const link = document.createElement('a');
+  link.href = LIVE_URL;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.style.display = 'none';
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+}
+
 function updateProjectCard() {
   const card = document.querySelector('[data-project-id="arcade-os"]');
   if (!card) return;
@@ -62,7 +76,7 @@ function updateProjectCard() {
   if (type) type.textContent = 'Standalone browser OS + portfolio cabinet';
 
   const value = card.querySelector('.project-value');
-  if (value) value.textContent = 'A standalone browser-based arcade operating system with draggable apps, six playable games, local persistence, procedural audio, NIMO-authorized Overdrive controls, diagnostics, and a separate cinematic cabinet presentation inside this portfolio.';
+  if (value) value.textContent = 'A standalone browser-based arcade operating system with draggable apps, seven playable games, local persistence, procedural audio, NIMO-authorized Overdrive controls, diagnostics, and a separate cinematic cabinet presentation inside this portfolio.';
 
   const actions = card.querySelector('.project-actions');
   if (!actions) return;
@@ -70,12 +84,12 @@ function updateProjectCard() {
   let source = actions.querySelector('[data-launch-standalone-arcade]');
   if (!source) {
     source = document.createElement('a');
-    source.href = REPOSITORY_URL;
+    source.href = LIVE_URL;
     source.target = '_blank';
     source.rel = 'noopener noreferrer';
     source.className = 'btn-primary arcade-standalone-launch';
     source.dataset.launchStandaloneArcade = '';
-    source.textContent = 'Open Standalone Repository';
+    source.textContent = 'Enter ArcadeOS - Live';
     actions.prepend(source);
   }
 
@@ -98,11 +112,11 @@ function updateCabinetBootActions() {
   const choices = document.querySelector('.boot-choice');
   if (!choices || choices.querySelector('[data-launch-standalone-arcade]')) return;
   const link = document.createElement('a');
-  link.href = REPOSITORY_URL;
+  link.href = LIVE_URL;
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
   link.dataset.launchStandaloneArcade = '';
-  link.textContent = 'OPEN ARCADEOS REPOSITORY';
+  link.textContent = 'ENTER ARCADEOS - LIVE';
   choices.insertBefore(link, choices.lastElementChild);
 }
 
@@ -113,10 +127,10 @@ function mountCabinetLinkPanel() {
   panel.className = 'arcade-standalone-panel';
   panel.dataset.standaloneLinkPanel = '';
   panel.innerHTML = `
-    <span class="arcade-standalone-panel__status"><i></i> SOURCE REPOSITORY LINKED</span>
+    <span class="arcade-standalone-panel__status"><i></i> LIVE DEPLOYMENT CONNECTED</span>
     <div>
       <strong>ARCADEOS 2.0</strong>
-      <small>Independent public repository</small>
+      <small>arcade-os-one.vercel.app</small>
     </div>
     <button type="button" data-launch-standalone-arcade>OPEN ↗</button>
   `;
@@ -133,7 +147,7 @@ function injectStyles() {
     .arcade-standalone-panel__status i{width:5px;height:5px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e}
     .arcade-standalone-panel>div{display:grid;gap:2px}.arcade-standalone-panel strong{color:#fff;font-size:.56rem;letter-spacing:.12em}.arcade-standalone-panel small{color:#718096;font-size:.43rem}
     .arcade-standalone-panel button{padding:7px 9px;border:1px solid rgba(103,232,249,.3);border-radius:6px;background:rgba(103,232,249,.08);color:#67e8f9;font:700 .48rem 'JetBrains Mono',monospace;cursor:pointer;transition:background .2s ease,transform .2s ease}.arcade-standalone-panel button:hover{transform:translateY(-1px);background:rgba(103,232,249,.15)}
-    [data-project-id="arcade-os"][data-standalone-linked="true"] .project-media:after{content:'STANDALONE REPOSITORY';position:absolute;right:12px;bottom:12px;padding:6px 8px;border:1px solid rgba(103,232,249,.3);border-radius:999px;background:rgba(2,7,16,.78);color:#67e8f9;font:700 .56rem 'JetBrains Mono',monospace;letter-spacing:.08em;backdrop-filter:blur(8px)}
+    [data-project-id="arcade-os"][data-standalone-linked="true"] .project-media:after{content:'LIVE - ARCADE-OS-ONE.VERCEL.APP';position:absolute;right:12px;bottom:12px;padding:6px 8px;border:1px solid rgba(103,232,249,.3);border-radius:999px;background:rgba(2,7,16,.78);color:#67e8f9;font:700 .56rem 'JetBrains Mono',monospace;letter-spacing:.08em;backdrop-filter:blur(8px)}
     .arcade-standalone-launch{box-shadow:0 0 24px rgba(103,232,249,.12)}
     @media(max-width:700px){.arcade-standalone-panel{grid-template-columns:1fr auto}.arcade-standalone-panel>span{display:none}.arcade-standalone-panel small{display:none}}
   `;
