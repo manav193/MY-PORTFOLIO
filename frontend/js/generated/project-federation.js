@@ -65,7 +65,7 @@ export const PROJECT_MANIFESTS = Object.freeze([
     "type": "utility-module",
     "description": "Seventy private browser-powered utilities for images, PDFs, text, development, and calculations.",
     "icon": "tools",
-    "entry": "https://tool-verse-theta.vercel.app/",
+    "entry": "https://toolverse.codes/",
     "knowledge": "project-knowledge.json#toolverse",
     "status": "stable",
     "capabilities": [
@@ -346,7 +346,7 @@ export const PROJECT_KNOWLEDGE_SOURCES = Object.freeze([
           "browser calculators"
         ],
         "routes": {
-          "open": "https://tool-verse-theta.vercel.app/",
+          "open": "https://toolverse.codes/",
           "caseStudy": "project-toolverse.html"
         },
         "limitations": [
@@ -705,7 +705,7 @@ export const PROJECT_MODULE_DEFINITIONS = Object.freeze([
       "type": "utility-module",
       "description": "Seventy private browser-powered utilities for images, PDFs, text, development, and calculations.",
       "icon": "tools",
-      "entry": "https://tool-verse-theta.vercel.app/",
+      "entry": "https://toolverse.codes/",
       "knowledge": "project-knowledge.json#toolverse",
       "status": "stable",
       "capabilities": [
@@ -761,7 +761,7 @@ export const PROJECT_MODULE_DEFINITIONS = Object.freeze([
             "browser calculators"
           ],
           "routes": {
-            "open": "https://tool-verse-theta.vercel.app/",
+            "open": "https://toolverse.codes/",
             "caseStudy": "project-toolverse.html"
           },
           "limitations": [
@@ -1174,7 +1174,7 @@ export const LEGACY_PROJECTS_DB = Object.freeze([
     ],
     "summary": "A privacy-first PWA delivering browser-based PDF, image, text, developer, student, and calculator tools.",
     "caseStudy": "project-toolverse.html",
-    "liveUrl": "https://tool-verse-theta.vercel.app/"
+    "liveUrl": "https://toolverse.codes/"
   },
   {
     "id": "shift-zero",

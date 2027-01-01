@@ -18,7 +18,7 @@
   {
     "id": "toolverse", "name": "ToolVerse", "version": "1.0.0", "type": "utility-module",
     "description": "Seventy private browser-powered utilities for images, PDFs, text, development, and calculations.",
-    "icon": "tools", "entry": "https://tool-verse-theta.vercel.app/", "knowledge": "project-knowledge.json#toolverse",
+    "icon": "tools", "entry": "https://toolverse.codes/", "knowledge": "project-knowledge.json#toolverse",
     "status": "stable", "capabilities": ["compress images", "merge PDFs", "text tools", "browser calculators"],
     "keywords": ["compress image", "merge pdf", "browser tools", "utilities"], "relatedModules": ["arcade-os", "nimo"],
     "navigation": { "backToArcade": "index.html#projects", "openRelatedProject": "project-toolverse.html", "askNimo": "index.html#nimo-widget" }

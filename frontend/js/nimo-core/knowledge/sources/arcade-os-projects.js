@@ -19,7 +19,7 @@ export const ARCADE_OS_PROJECTS_SOURCE = Object.freeze({
       id: 'toolverse', name: 'ToolVerse', aliases: ['toolverse', 'tool verse', 'utility tools', 'टूलवर्स'], category: 'web', type: 'web application / PWA',
       summary: 'A privacy-first PWA delivering browser-based PDF, image, text, developer, student, and calculator tools.',
       technologies: ['HTML', 'CSS', 'Vanilla JS', 'Node SSG', 'Playwright'], capabilities: ['open the ToolVerse application', 'view the ToolVerse case study'], limitations: ['Individual tool capabilities require a ToolVerse-generated manifest.'],
-      routes: { open: 'https://tool-verse-theta.vercel.app/', caseStudy: 'project-toolverse.html' }, supportedActions: ['lookup', 'navigate']
+      routes: { open: 'https://toolverse.codes/', caseStudy: 'project-toolverse.html' }, supportedActions: ['lookup', 'navigate']
     },
     {
       id: 'shift-zero', name: 'SHIFT-ZERO', aliases: ['shift zero', 'shiftzero', 'gravity shift', 'शिफ्ट जीरो'], category: 'game', type: 'game architecture and HUD design',

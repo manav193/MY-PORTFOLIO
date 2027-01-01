@@ -15,6 +15,7 @@ const SERVICES = [
   { id: 'toolverse', name: 'ToolVerse', url: () => 'https://toolverse.codes/', kind: 'site' },
   { id: 'veldora', name: 'VELDORA', url: () => 'https://veldora-bites.vercel.app/', kind: 'site' },
   { id: 'arcade', name: 'ArcadeOS', url: () => 'https://arcade-os-one.vercel.app/', kind: 'site' },
+  { id: 'priyas-kitchen', name: "Priya's Kitchen", url: () => 'https://priya-s-kitchen-blond.vercel.app/', kind: 'site' },
   { id: 'nimo', name: 'NIMO Worker', url: () => 'https://nimo-core.manav-nimo.workers.dev/api/health', kind: 'worker' }
 ];
 
