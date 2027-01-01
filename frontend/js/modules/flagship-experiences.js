@@ -175,7 +175,7 @@ async function probe(url) {
     const response = await fetch(url, {
       method: 'GET',
       cache: 'no-store',
-      mode: url.includes('nimo-core.manav-nimo.workers.dev') ? 'no-cors' : 'cors',
+      mode: 'no-cors', // cross-origin demos send no CORS headers; opaque response = reachable, no console error
       signal: controller.signal,
       headers: { Accept: 'text/html,application/json' }
     });
