@@ -77,24 +77,19 @@ async function probe(service) {
     } finally { clearTimeout(timer); }
   };
   try {
-    // First try a normal CORS request so a real HTTP status can be shown.
-    const response = await attempt(service.kind === 'worker' ? 'no-cors' : 'cors');
-    return { ok: response.ok, reachable: response.type === 'opaque', status: response.status, latency: latency() };
+    // Cross-origin sites (e.g. toolverse.codes, priya-s-kitchen) do not send
+    // CORS headers, so a 'cors' probe logs a console error even when caught.
+    // Probe them in no-cors mode: an opaque response proves the server is
+    // reachable (status stays hidden, so we never claim "Operational").
+    // Same-origin endpoints keep 'cors' so a real HTTP status can be shown.
+    const target = new URL(service.url(), window.location.href);
+    const mode = target.origin === window.location.origin ? 'cors' : 'no-cors';
+    const response = await attempt(mode);
+    return { ok: response.ok, reachable: response.ok || response.type === 'opaque', status: response.status, latency: latency() };
   } catch (error) {
-    if (error?.name === 'AbortError' || service.kind === 'worker') {
-      return { ok: false, reachable: false, status: 0, latency: latency(), reason: error?.name === 'AbortError' ? 'Timed out' : 'Unreachable' };
-    }
-    // A cross-origin site without CORS headers makes fetch() throw even when
-    // the site is up. Retry in no-cors mode: an opaque response proves the
-    // server answered (status stays hidden, so we never claim "Operational"),
-    // while a truly down site (DNS/connection failure) still throws here.
-    try {
-      const opaque = await attempt('no-cors');
-      return { ok: false, reachable: opaque.type === 'opaque', status: 0, latency: latency() };
-    } catch (retryError) {
-      return { ok: false, reachable: false, status: 0, latency: latency(), reason: retryError?.name === 'AbortError' ? 'Timed out' : 'Unreachable' };
-    }
+    return { ok: false, reachable: false, status: 0, latency: latency(), reason: error?.name === 'AbortError' ? 'Timed out' : 'Unreachable' };
   }
+
 }
 
 function healthMarkup(service) {

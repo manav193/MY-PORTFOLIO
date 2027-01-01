@@ -1627,6 +1627,56 @@ body.cursor-pressed .cursor-ring {
 }
 .experiment-card__actions a:hover { background: var(--color-surface-elevated); border-color: var(--color-border-strong); }
 
+.live-ai-apps {
+  width: 100%;
+  margin-top: 64px;
+  padding: 64px 0 calc(var(--os-dock-height) + (var(--fixed-ui-gap) * 2));
+  border-top: 1px solid var(--color-border);
+}
+.live-ai-apps__header { max-width: none; margin-bottom: 36px; }
+.live-ai-apps__header h3 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 500; }
+.ai-apps-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 24px);
+  align-items: stretch;
+}
+.ai-app-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft), inset 0 1px 0 rgba(var(--highlight-rgb), 0.08);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.ai-app-card:hover {
+  border-color: var(--color-border-strong);
+  transform: translateY(-2px);
+}
+.ai-app-card__meta {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ai-app-card h4 { margin: 16px 0 10px; font-size: 1.25rem; line-height: 1.25; }
+.ai-app-card p { min-height: 0; margin: 0 0 24px; color: var(--color-text-secondary); font-size: 0.95rem; line-height: 1.6; overflow-wrap: anywhere; }
+.ai-app-card__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; width: 100%; }
+.ai-app-card__actions a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  font-size: 0.75rem;
+}
+
 @media (max-width: 900px) {
   .credibility-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .credibility-grid > div { border-bottom: 1px solid var(--color-border); }
@@ -1635,6 +1685,7 @@ body.cursor-pressed .cursor-ring {
   .project-showcase { grid-template-columns: 1fr; }
   .project-card-featured { grid-column: auto; }
   .project-card-featured .project-media { aspect-ratio: 16 / 9; }
+  .ai-apps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 600px) {
@@ -1650,6 +1701,9 @@ body.cursor-pressed .cursor-ring {
   .more-experiments { margin-top: 80px; padding-top: 48px; }
   .experiments-grid { grid-template-columns: 1fr; gap: 18px; }
   .experiment-card__content { padding: 20px; }
+  .live-ai-apps { margin-top: 48px; padding-top: 48px; }
+  .ai-apps-grid { grid-template-columns: 1fr; gap: 16px; }
+  .ai-app-card { padding: 20px; }
 }
 :where(.sr-only) {
   position: absolute !important;
